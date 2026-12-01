@@ -107,12 +107,12 @@
       background: linear-gradient(145deg, rgba(12, 27, 51, 0.92), rgba(38, 11, 18, 0.88));
       color: var(--text-primary);
       text-decoration: none;
-      padding: 15px 18px;
+      padding: 18px 20px;
       border-radius: 14px;
       border: 1px solid var(--border-color);
       transition: all 0.22s ease;
       font-weight: 600;
-      font-size: 0.96rem;
+      font-size: 1rem;
       cursor: pointer;
       width: 100%;
       font-family: 'Inter', sans-serif;
@@ -128,25 +128,15 @@
     .link-content {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 16px;
       text-align: left;
-      min-width: 0;
     }
 
     .link-card i.icon {
-      font-size: 1.35rem;
-      width: 26px;
+      font-size: 1.4rem;
+      width: 28px;
       text-align: center;
       flex-shrink: 0;
-    }
-
-    .sub-text {
-      display: block;
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      font-weight: 400;
-      margin-top: 2px;
-      word-break: break-all;
     }
 
     .instagram i.icon { color: #f43f5e; }
@@ -156,7 +146,7 @@
 
     .arrow {
       color: var(--text-secondary);
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       transition: transform 0.2s ease, color 0.2s ease;
       flex-shrink: 0;
       margin-left: 8px;
@@ -168,11 +158,11 @@
     }
 
     .badge-pill {
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       color: #fdba74;
       background: rgba(194, 65, 12, 0.25);
       border: 1px solid rgba(234, 88, 12, 0.4);
-      padding: 4px 10px;
+      padding: 5px 12px;
       border-radius: 999px;
       font-weight: 600;
       white-space: nowrap;
@@ -198,10 +188,7 @@
       <a href="https://www.instagram.com/kilvarikh/" target="_blank" rel="noopener noreferrer" class="link-card instagram">
         <div class="link-content">
           <i class="fab fa-instagram icon"></i>
-          <div>
-            <span>Compte Instagram (@kilvarikh)</span>
-            <span class="sub-text">https://www.instagram.com/kilvarikh/</span>
-          </div>
+          <span>Compte Instagram (@kilvarikh)</span>
         </div>
         <i class="fas fa-chevron-right arrow"></i>
       </a>
@@ -209,10 +196,7 @@
       <a href="https://wa.me/212705706324" target="_blank" rel="noopener noreferrer" class="link-card whatsapp">
         <div class="link-content">
           <i class="fab fa-whatsapp icon"></i>
-          <div>
-            <span>Contacter sur WhatsApp</span>
-            <span class="sub-text">+212 705 706 324 • https://wa.me/212705706324</span>
-          </div>
+          <span>Contacter sur WhatsApp</span>
         </div>
         <i class="fas fa-chevron-right arrow"></i>
       </a>
@@ -220,21 +204,15 @@
       <a href="tel:+212705706324" class="link-card phone" title="Appuyer pour appeler">
         <div class="link-content">
           <i class="fas fa-phone icon"></i>
-          <div>
-            <span>Numéro de téléphone</span>
-            <span class="sub-text">+212 705 706 324</span>
-          </div>
+          <span>Appeler le numéro</span>
         </div>
-        <span class="badge-pill">Appeler</span>
+        <span class="badge-pill">+212 705 706 324</span>
       </a>
 
       <a href="./mohamed-dahbi.vcf" download="mohamed-dahbi.vcf" class="link-card vcard">
         <div class="link-content">
           <i class="fas fa-address-card icon"></i>
-          <div>
-            <span>Enregistrer le contact</span>
-            <span class="sub-text">Mohamed Dahbi • MedTap • +212 705 706 324</span>
-          </div>
+          <span>Enregistrer le contact</span>
         </div>
         <span class="badge-pill">Fiche VCF</span>
       </a>

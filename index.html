@@ -130,25 +130,27 @@
       align-items: center;
       gap: 14px;
       text-align: left;
+      min-width: 0;
     }
 
     .link-card i.icon {
       font-size: 1.35rem;
       width: 26px;
       text-align: center;
+      flex-shrink: 0;
     }
 
-    .phone-sub {
+    .sub-text {
       display: block;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-secondary);
       font-weight: 400;
       margin-top: 2px;
+      word-break: break-all;
     }
 
     .instagram i.icon { color: #f43f5e; }
     .whatsapp i.icon  { color: #22c55e; }
-    .maps i.icon      { color: var(--burnt-orange-bright); }
     .phone i.icon     { color: #38bdf8; }
     .vcard i.icon     { color: #f59e0b; }
 
@@ -156,6 +158,8 @@
       color: var(--text-secondary);
       font-size: 0.85rem;
       transition: transform 0.2s ease, color 0.2s ease;
+      flex-shrink: 0;
+      margin-left: 8px;
     }
 
     .link-card:hover .arrow {
@@ -172,6 +176,8 @@
       border-radius: 999px;
       font-weight: 600;
       white-space: nowrap;
+      flex-shrink: 0;
+      margin-left: 8px;
     }
   </style>
 </head>
@@ -189,36 +195,34 @@
     </div>
 
     <div class="links">
-      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="link-card instagram">
+      <a href="https://www.instagram.com/kilvarikh/" target="_blank" rel="noopener noreferrer" class="link-card instagram">
         <div class="link-content">
           <i class="fab fa-instagram icon"></i>
-          <span>Compte Instagram</span>
+          <div>
+            <span>Compte Instagram (@kilvarikh)</span>
+            <span class="sub-text">https://www.instagram.com/kilvarikh/</span>
+          </div>
         </div>
         <i class="fas fa-chevron-right arrow"></i>
       </a>
 
-      <a href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" class="link-card whatsapp">
+      <a href="https://wa.me/212705706324" target="_blank" rel="noopener noreferrer" class="link-card whatsapp">
         <div class="link-content">
           <i class="fab fa-whatsapp icon"></i>
-          <span>Contacter sur WhatsApp</span>
+          <div>
+            <span>Contacter sur WhatsApp</span>
+            <span class="sub-text">+212 705 706 324 • https://wa.me/212705706324</span>
+          </div>
         </div>
         <i class="fas fa-chevron-right arrow"></i>
       </a>
 
-      <a href="https://maps.google.com/?q=Kenitra,Morocco" target="_blank" rel="noopener noreferrer" class="link-card maps">
-        <div class="link-content">
-          <i class="fas fa-location-dot icon"></i>
-          <span>Localisation sur la carte</span>
-        </div>
-        <i class="fas fa-chevron-right arrow"></i>
-      </a>
-
-      <a href="tel:+212600000000" class="link-card phone" title="Appuyer pour appeler">
+      <a href="tel:+212705706324" class="link-card phone" title="Appuyer pour appeler">
         <div class="link-content">
           <i class="fas fa-phone icon"></i>
           <div>
             <span>Numéro de téléphone</span>
-            <span class="phone-sub">+212 6 00 00 00 00</span>
+            <span class="sub-text">+212 705 706 324</span>
           </div>
         </div>
         <span class="badge-pill">Appeler</span>
@@ -229,7 +233,7 @@
           <i class="fas fa-address-card icon"></i>
           <div>
             <span>Enregistrer le contact</span>
-            <span class="phone-sub">Nom, MedTap et numéro</span>
+            <span class="sub-text">Mohamed Dahbi • MedTap • +212 705 706 324</span>
           </div>
         </div>
         <span class="badge-pill">Fiche VCF</span>
